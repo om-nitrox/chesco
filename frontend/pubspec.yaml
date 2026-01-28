@@ -1,0 +1,36 @@
+name: frontend
+description: "Chess analysis & puzzle app"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking & state
+  dio: ^5.4.0
+  provider: ^6.1.1
+
+  # WebView for chessboard.js
+  webview_flutter: ^4.8.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/chess/board.html
+    - assets/chess/css/chessboard-1.0.0.min.css
+    - assets/chess/js/jquery-3.6.0.min.js
+    - assets/chess/js/chessboard-1.0.0.min.js
+    - assets/chess/img/chesspieces/wikipedia/
